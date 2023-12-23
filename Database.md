@@ -30,7 +30,6 @@
 | `description`         | text      | not null, limit 300                 |
 | `price`               | number    | not null                            |
 | `discount`            | number    |                                     |
-| `description`         | text      | not null, limit 300                 |
 | `photo`               | ?         |     ?                               |
 | `created_at`          | date      | not null                            |
 | `updated_at`          | number    | not null                            |
